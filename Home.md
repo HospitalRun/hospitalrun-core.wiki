@@ -1,1 +1,1 @@
-This wiki is used for development. 
+This wiki is used for development purpose. 
